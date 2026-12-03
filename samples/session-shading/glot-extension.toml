@@ -1,0 +1,16 @@
+[extension]
+id = "samples.session-shading"
+name = "Session shading"
+version = "0.1.0"
+publisher = "samples"
+description = "Shades the Asian, London and New York sessions behind the candles."
+license = "MIT"
+api = "^1.0"
+main = "dist/index.js"
+
+[permissions]
+chart.overlay = true
+
+[[contributes.chartOverlays]]
+id = "sessions"
+title = "Trading sessions"

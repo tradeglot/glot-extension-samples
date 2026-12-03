@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@tradeglot/extension-api": ["./vendor/extension-api/packages/extension-api/src/index.ts"],
+      "@tradeglot/extension-api/manifest": [
+        "./vendor/extension-api/packages/extension-api/src/manifest.ts"
+      ]
+    }
+  },
+  "include": ["samples/*/src", "test", "vendor/extension-api/packages/extension-api/src"]
+}
