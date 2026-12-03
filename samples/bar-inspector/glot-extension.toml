@@ -1,0 +1,17 @@
+[extension]
+id = "samples.bar-inspector"
+name = "Bar inspector"
+version = "0.1.0"
+publisher = "samples"
+description = "A bottom panel that lists the last bars of the chart with their range and change."
+license = "MIT"
+api = "^1.0"
+main = "dist/index.js"
+
+[permissions]
+data.read = ["candles"]
+
+[[contributes.panels]]
+id = "bar-inspector"
+title = "Bar inspector"
+location = "bottom"

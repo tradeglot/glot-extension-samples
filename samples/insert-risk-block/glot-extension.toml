@@ -1,0 +1,18 @@
+[extension]
+id = "samples.insert-risk-block"
+name = "Insert risk block"
+version = "0.1.0"
+publisher = "samples"
+description = "Command that proposes a risk block for the strategy in the active file; you review the diff."
+license = "MIT"
+api = "^1.0"
+main = "dist/index.js"
+
+[permissions]
+editor.read = true
+editor.propose = true
+
+[[contributes.commands]]
+id = "insert-risk-block"
+title = "Insert risk block"
+keybinding = "ctrl+alt+r"

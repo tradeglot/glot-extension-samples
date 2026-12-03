@@ -1,0 +1,16 @@
+[extension]
+id = "samples.honest-summary"
+name = "Honest summary"
+version = "0.1.0"
+publisher = "samples"
+description = "Puts in-sample and out-of-sample results side by side and flags what the backtest left out."
+license = "MIT"
+api = "^1.0"
+main = "dist/index.js"
+
+[permissions]
+data.read = ["report"]
+
+[[contributes.reportSections]]
+id = "honest-summary"
+title = "Honest summary"
