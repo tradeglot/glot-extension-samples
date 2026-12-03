@@ -1,6 +1,22 @@
+<!-- tradeglot:header -->
+<div align="center">
+
 # Glot Extension Samples
 
+**Small, complete Glot Studio extensions, one for each extension point. Copy one to start your own.**
+
+[![Status](https://img.shields.io/badge/status-draft-lightgrey)](#status)
+[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Part of TradeGlot](https://img.shields.io/badge/part%20of-TradeGlot-0b1f3a)](https://github.com/tradeglot)
+
+[Language spec](https://github.com/tradeglot/glot-spec) · [All repositories](https://github.com/tradeglot) · [tradeglot.com](https://tradeglot.com)
+
+</div>
+<!-- /tradeglot:header -->
+
 Small, complete Glot Studio extensions, one for each extension point of the Glot Extension API 1.0. Copy one to start your own; the samples are MIT licensed.
+
+<a id="status"></a>
 
 > **Status: draft, in development.** Glot Studio extensions are not available yet, and the API may change before 1.0.
 
@@ -28,3 +44,30 @@ just check
 ```
 
 License: MIT. Contributions need a signed [CLA](CLA.md); see [CONTRIBUTING.md](CONTRIBUTING.md). Names and logos: [TRADEMARKS.md](TRADEMARKS.md).
+
+<!-- tradeglot:footer -->
+
+## Part of the Glot language project
+
+Glot is a trading language by [TradeGlot](https://tradeglot.com) that brings Pine Script and MQL ideas into one deterministic, AI-friendly language. Everything here is in development and may change before 1.0.
+
+<details>
+<summary>All open repositories</summary>
+
+| Area                   | Repository                                                                | What it is                                         |
+| ---------------------- | ------------------------------------------------------------------------- | -------------------------------------------------- |
+| Language and standards | [glot-spec](https://github.com/tradeglot/glot-spec)                       | The language specification and grammar             |
+|                        | [tgs](https://github.com/tradeglot/tgs)                                   | TradeGlot Standards and conformance suites         |
+| Formats and protocols  | [glot-engine-protocol](https://github.com/tradeglot/glot-engine-protocol) | Front end to engine protocol and TypeScript client |
+|                        | [glot-report-schema](https://github.com/tradeglot/glot-report-schema)     | Backtest report format and validator               |
+|                        | [glot-candle-format](https://github.com/tradeglot/glot-candle-format)     | Market data format and Python library              |
+| Building blocks        | [glot-charts](https://github.com/tradeglot/glot-charts)                   | Financial chart library for the web                |
+|                        | [glot-extension-api](https://github.com/tradeglot/glot-extension-api)     | API for Glot Studio extensions                     |
+|                        | **glot-extension-samples** (this repository)                              | Sample extensions                                  |
+| AI and learning        | [glot-mcp](https://github.com/tradeglot/glot-mcp)                         | MCP server interface for AI assistants             |
+|                        | [glot-skills](https://github.com/tradeglot/glot-skills)                   | Agent Skills for writing Glot                      |
+|                        | [glot-examples](https://github.com/tradeglot/glot-examples)               | Sample indicators and strategies                   |
+|                        | [vscode-glot](https://github.com/tradeglot/vscode-glot)                   | VS Code extension                                  |
+
+</details>
+<!-- /tradeglot:footer -->
