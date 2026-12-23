@@ -23,7 +23,3 @@ samples:
 hygiene:
     @python3 scripts/check_repo_hygiene.py
     @python3 scripts/check_public.py | tail -n 20
-
-# After the Extension API changes: copy it from a checkout next to this one.
-sync-api:
-    @pnpm -s sync-api

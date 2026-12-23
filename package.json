@@ -12,13 +12,12 @@
     "format": "prettier --write .",
     "format:check": "prettier --check --log-level warn .",
     "test": "vitest run --reporter=dot",
-    "sync-api": "node ../glot-extension-api/scripts/export-package.mjs vendor/extension-api",
     "build": "node scripts/build.mjs",
     "check-samples": "glot-extension check samples/*"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
-    "@tradeglotnpm/extension-api": "workspace:*",
+    "@tradeglotnpm/extension-api": "1.0.0",
     "@types/node": "^22.20.7",
     "esbuild": "0.25.10",
     "eslint": "^9.39.5",

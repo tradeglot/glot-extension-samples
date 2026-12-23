@@ -9,7 +9,6 @@ Sample Glot Studio extensions (MIT), at least one per extension point and permis
 | Check before reporting done  | `just check` (format, lint, typecheck, tests, samples, repository checks) |
 | Test one sample              | `pnpm test -t "insert risk block"`                                        |
 | Bundle and check the samples | `pnpm build && pnpm check-samples`                                        |
-| Refresh the vendored API     | `pnpm sync-api` (needs `../glot-extension-api`)                           |
 
 ## Layout
 
@@ -18,7 +17,6 @@ Sample Glot Studio extensions (MIT), at least one per extension point and permis
 | `samples/<name>/`        | `glot-extension.toml`, `src/index.ts` (or `themes/` for themes), `README.md`                    |
 | `test/manifests.test.ts` | Every manifest passes the registry checks; code registers exactly what the manifest contributes |
 | `test/behavior.test.ts`  | Logic of each sample                                                                            |
-| `vendor/extension-api/`  | Built copy of `@tradeglotnpm/extension-api`; never edit by hand, run `pnpm sync-api`            |
 
 ## Rules
 
