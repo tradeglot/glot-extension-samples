@@ -1,6 +1,6 @@
-// Report section sample: compares the two segments of a glot-report 1.0 document and lists
+// Report section sample: compares the two segments of a glot-report 1.x document and lists
 // the caveats a reader should see first. Returns declarative blocks; the host draws them.
-import { defineExtension, type ReportBlock } from "@tradeglot/extension-api";
+import { defineExtension, type ReportBlock } from "@tradeglotnpm/extension-api";
 
 interface Money {
   amount: string;

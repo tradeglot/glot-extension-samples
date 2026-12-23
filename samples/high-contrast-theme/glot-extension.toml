@@ -1,9 +1,9 @@
 [extension]
 id = "samples.high-contrast-theme"
 name = "High contrast"
-version = "0.1.0"
+version = "1.0.0"
 publisher = "samples"
-description = "A dark theme with stronger contrast for the editor and the interface."
+description = "Dark and light interface colors with stronger contrast between text and background."
 license = "MIT"
 api = "^1.0"
 
@@ -12,3 +12,9 @@ id = "high-contrast-dark"
 title = "High contrast dark"
 kind = "dark"
 path = "themes/high-contrast-dark.json"
+
+[[contributes.themes]]
+id = "high-contrast-light"
+title = "High contrast light"
+kind = "light"
+path = "themes/high-contrast-light.json"

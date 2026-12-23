@@ -1,0 +1,16 @@
+[extension]
+id = "samples.list-inputs"
+name = "List inputs"
+version = "1.0.0"
+publisher = "samples"
+description = "A command that writes the inputs of the active file, with their line numbers, to the output."
+license = "MIT"
+api = "^1.0"
+main = "dist/index.js"
+
+[permissions]
+editor.read = true
+
+[[contributes.commands]]
+id = "list-inputs"
+title = "List inputs"

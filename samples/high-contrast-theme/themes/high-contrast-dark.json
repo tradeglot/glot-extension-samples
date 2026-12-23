@@ -1,14 +1,9 @@
 {
   "bg": "#000000",
-  "surface": "#0B0B12",
-  "border": "#6B6F8E",
-  "text": "#FFFFFF",
-  "muted": "#C9CCE0",
-  "accent": "#C4BBFF",
-  "up": "#5EA2FF",
-  "down": "#FF8F5A",
-  "editor.keyword": "#C4BBFF",
-  "editor.string": "#9FE3B4",
-  "editor.number": "#FFD8A8",
-  "editor.comment": "#A3A8C3"
+  "surface": "#0b0b12",
+  "surface2": "#1a1a26",
+  "border": "#6b6f8e",
+  "text": "#ffffff",
+  "muted": "#c9cce0",
+  "accent": "#8f80ff"
 }

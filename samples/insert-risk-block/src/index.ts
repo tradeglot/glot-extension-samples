@@ -1,6 +1,6 @@
 // Command sample: proposes a `risk` block (Glot spec §9.5) right after the strategy
 // declaration. The user sees the diff and accepts or rejects it; nothing is saved silently.
-import { defineExtension, type ProposedEdit } from "@tradeglot/extension-api";
+import { defineExtension, type ProposedEdit } from "@tradeglotnpm/extension-api";
 
 export const RISK_BLOCK = `
 risk {
