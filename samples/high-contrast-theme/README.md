@@ -1,7 +1,11 @@
 # High contrast
 
-A dark theme with stronger contrast for the editor and the interface.
+Dark and light interface colors with stronger contrast between text and background.
 
-- Extension point: `themes`
-- Permissions: see [`glot-extension.toml`](glot-extension.toml)
-- Code: none (theme data only)
+- Extension point: theme
+- Permissions: none ([`glot-extension.toml`](glot-extension.toml))
+- Code: none, only [`themes/`](themes)
+
+Colors as data. A theme file sets seven interface colors; buy, sell, paper and real-money colors stay the Studio's. The package check measures the contrast.
+
+**Try it:** Press **Use High contrast dark** or **light** on the extension's card, in the matching Studio mode.

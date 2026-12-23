@@ -1,0 +1,17 @@
+[extension]
+id = "samples.reference-rates"
+name = "Euro reference rates"
+version = "1.0.0"
+publisher = "samples"
+description = "A side bar tab with the euro reference rates the European Central Bank published last."
+license = "MIT"
+api = "^1.0"
+main = "dist/index.js"
+
+[permissions]
+network = ["data-api.ecb.europa.eu"]
+
+[[contributes.panels]]
+id = "reference-rates"
+title = "Euro rates"
+location = "side"

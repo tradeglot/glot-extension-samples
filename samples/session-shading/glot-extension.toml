@@ -1,7 +1,7 @@
 [extension]
 id = "samples.session-shading"
 name = "Session shading"
-version = "0.1.0"
+version = "1.0.0"
 publisher = "samples"
 description = "Shades the Asian, London and New York sessions behind the candles."
 license = "MIT"
@@ -10,6 +10,7 @@ main = "dist/index.js"
 
 [permissions]
 chart.overlay = true
+data.read = ["candles"]             # without it the overlay gets no bars
 
 [[contributes.chartOverlays]]
 id = "sessions"

@@ -1,7 +1,7 @@
 [extension]
 id = "samples.insert-risk-block"
 name = "Insert risk block"
-version = "0.1.0"
+version = "1.0.0"
 publisher = "samples"
 description = "Command that proposes a risk block for the strategy in the active file; you review the diff."
 license = "MIT"

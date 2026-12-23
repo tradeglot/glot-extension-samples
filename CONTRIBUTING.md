@@ -1,6 +1,6 @@
 # Contributing to Glot Extension Samples
 
-This project is in development. Every interface may still change before 1.0.
+The samples follow version 1.0 of the Glot Extension API.
 
 ## Ways to help
 

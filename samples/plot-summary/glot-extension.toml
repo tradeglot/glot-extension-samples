@@ -1,0 +1,17 @@
+[extension]
+id = "samples.plot-summary"
+name = "Plot summary"
+version = "1.0.0"
+publisher = "samples"
+description = "A side bar tab with the last value, low and high of every line the running script plots."
+license = "MIT"
+api = "^1.0"
+main = "dist/index.js"
+
+[permissions]
+data.read = ["series"]
+
+[[contributes.panels]]
+id = "plot-summary"
+title = "Plots"
+location = "side"

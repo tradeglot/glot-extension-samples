@@ -1,5 +1,5 @@
 // Chart overlay sample: shades each bar by the trading session its open time falls in (UTC).
-import { defineExtension, type OverlayFrame } from "@tradeglot/extension-api";
+import { defineExtension, type OverlayFrame } from "@tradeglotnpm/extension-api";
 
 /** Sessions in UTC hours [start, end). Overlaps keep the later session. */
 export const SESSIONS = [
