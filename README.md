@@ -52,7 +52,7 @@ Then open Glot Studio, choose **Extensions** in the side bar, press **Load from 
 
 `pnpm test` checks each manifest, activates the code in a test host that enforces the manifest, and fails when the code registers anything other than what the manifest contributes, or when a point or permission has no sample. `pnpm check-samples` runs the registry's package check on the built folders.
 
-The Extension API package is not on npm yet, so a built copy is in `vendor/extension-api/`; refresh it with `pnpm sync-api` from a `glot-extension-api` checkout next to this one.
+The Extension API comes from npm: [`@tradeglotnpm/extension-api`](https://www.npmjs.com/package/@tradeglotnpm/extension-api).
 
 ## Develop
 
